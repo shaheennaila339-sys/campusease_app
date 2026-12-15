@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Campus Ease",
+    "slug": "campus-ease",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.campuseaseapp.mobile"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "17eb4268-2ab7-4dff-84e9-32352cfde3a3"
+      }
+    }
+  }
+}
